@@ -207,10 +207,9 @@ Input: 12345
 Output: 54321
 
 Hint:
-Think about using:
-
-% 10
+Think about using: % 10
 // 10
+
 14. Armstrong Number Checker
 
 Topics: Loops, arithmetic
@@ -221,6 +220,7 @@ Example
 
 Input: 153
 Output: Armstrong Number
+
 15. Password Validator
 
 Topics: Strings, conditionals
@@ -234,3 +234,68 @@ Contain at least one digit.
 Contain at least one uppercase letter.
 
 Print whether the password is valid or invalid.
+16. Rock-Paper-Scissors
+
+Topics: if-elif, strings
+
+The computer chooses one of:
+
+Rock
+Paper
+Scissors
+
+The user chooses one.
+
+Determine the winner.
+
+Bonus: Let the game continue until the user quits.
+
+17. Count Words in a Sentence
+
+Topics: Strings
+
+Input:
+
+Python is easy to learn
+
+Output:
+
+Number of words: 5
+
+Hint:
+Look for a string method that splits a sentence into words.
+
+18. Remove Duplicate Elements
+
+Topics: Lists
+
+Input:
+
+[1, 2, 2, 3, 4, 4, 5]
+
+Output:
+
+[1, 2, 3, 4, 5]
+
+Try solving it without using set() first.
+
+19. Contact Book
+
+Topics: Dictionaries, loops
+
+Create a menu:
+
+1. Add Contact
+2. Search Contact
+3. Delete Contact
+4. Show All Contacts
+5. Exit
+
+Store contacts in a dictionary.
+
+Example:
+
+{
+    "Alice": "9876543210",
+    "Bob": "9123456789"
+}
